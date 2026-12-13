@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-linear-to-b from-gray-200 via-gray-300 to-gray-500">
+    <header class="">CALCULATOR</header>
+    <main class="">
+      <div class="theframe">
+        <div class="themain grid grid-cols-4 gap-0.5 grid-rows-6 border-2 border-black rounded-md p-1 ">
+          <div id="Solution" class="solution p-4 col-start-1 col-span-4 border border-gray-600 rounded-md "></div>
+
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">%</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">CE</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">C</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">DEL</button>
+
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">¹⁄ₓ</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">x²</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">²√x</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-operator="÷">÷</button>
+
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-number="7">7</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-number="8">8</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-number="9">9</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-operator="x">X</button>
+
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-number="4">4</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-number="5">5</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-number="6">6</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-operator="-">-</button>
+
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md data-number" data-number="1">1</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md data-number" data-number="2">2</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md data-number" data-number="3">3</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md data-number" data-operator="+">+</button>
+
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">+/-</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md" data-number="0">0</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">.</button>
+          <button class="btn p-2.5 border border-black hover:bg-gray-400 rounded-md">=</button>
+        </div>
+      </div>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
